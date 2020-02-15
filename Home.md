@@ -1,12 +1,12 @@
 # Welcome to the Reply Bot wiki!
 
-1) [What is Reply Bot?](#What_is_Reply_Bot?)
-2) [How does it work?](How_does_it_work?)
-3) [How can I use it?](How_can_I_use_it?)
+1) **What is Reply Bot?**
+2) **How does it work?**
+3) **How can I use it?**
 
 ## What is Reply Bot?
 
-Reply Bot is a bot using the latest version of [discord.py](https://pypi.org/project/discord.py/) aimed at bringing the functionality of replying to a message that other chat services (like WhatsApp) have using only the API provided by Discord.
+Reply Bot is a bot using the latest version of [discord.py](https://pypi.org/project/discord.py/) aimed at bringing the functionality of replying to a message that other chat services (like WhatsApp) have, using only the API provided by Discord.
 
 ## How does it work?
 
